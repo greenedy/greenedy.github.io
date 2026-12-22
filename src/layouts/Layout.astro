@@ -14,7 +14,7 @@ interface Props {
 
 const {
   title = "Dylan Greene",
-  description = "Dylan Greene is a software engineer at the Canada Border Services Agency, working full-stack and mostly on AWS.",
+  description = "Dylan Greene is a software developer at the Canada Border Services Agency, working full-stack and mostly on AWS.",
 } = Astro.props;
 
 const isHome = (Astro.url.pathname.replace(/\/$/, "") || "/") === "/";
@@ -26,7 +26,7 @@ const person = {
   "@type": "Person",
   name: "Dylan Greene",
   url: new URL("/", Astro.site).href,
-  jobTitle: "Software Engineer",
+  jobTitle: "Software Developer",
   worksFor: { "@type": "Organization", name: "Canada Border Services Agency" },
   alumniOf: { "@type": "CollegeOrUniversity", name: "University of Ottawa" },
   sameAs: [
@@ -64,7 +64,7 @@ const year = new Date().getFullYear();
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Dylan Greene, Software Engineer" />
+    <meta property="og:image:alt" content="Dylan Greene, Software Developer" />
     <meta name="twitter:card" content="summary_large_image" />
 
     <link rel="sitemap" href="/sitemap-index.xml" />
